@@ -1,10 +1,12 @@
-# AlgoLens
+# AlgoVisualize
+
+[Open AlgoVisualize](https://algovisualize-sagar.vercel.app/) · [Browse problems by topic](https://algovisualize-sagar.vercel.app/#library)
 
 A React and TypeScript visualizer for [Sagarsen2003’s Java solutions](https://github.com/Sagarsen2003/LeetCode-Solved--Problems/tree/b53b4835653ab6e607067bdd8be20e9417bc8a10). The library contains 19 problems grouped into nine topics. Each problem has three examples, editable input, a diagram, an explanation and highlighted Java.
 
 ## Open the app
 
-Open **AlgoLens.html** after building for an offline copy. The LeetCode and GitHub links need internet access. AlgoLens always uses dark mode. Saved problems are stored in the current browser when available and may differ between the local file and a hosted copy.
+Open **AlgoVisualize.html** after building for an offline copy. The LeetCode and GitHub links need internet access. AlgoVisualize always uses dark mode. Saved problems are stored in the current browser when available and may differ between the local file and a hosted copy.
 
 ## Develop and test
 
@@ -21,7 +23,7 @@ Open [the visualizer](http://127.0.0.1:5180/) or [the grouped library](http://12
 - Select **Edit input** to run a different example. Input sizes are bounded to keep the diagrams readable.
 - Open **Approach** for the reasoning behind the solution. The code view hides comments and imports for readability. **Copy code** copies the original Java file.
 - Run `npm test` for trace, validation and source coverage tests. With the dev server running and Chrome installed, run `npm run test:browser` for desktop and mobile viewport checks. Set `TEST_URL` to use another URL.
-- Run `npm run build` to type-check, generate the static site in `dist/` and create the standalone `AlgoLens.html` file. Serve `dist/` at the site root. The app needs no backend.
+- Run `npm run build` to type-check, generate the static site in `dist/` and create the standalone `AlgoVisualize.html` file. Serve `dist/` at the site root. The app needs no backend.
 
 ## How the walkthroughs work
 

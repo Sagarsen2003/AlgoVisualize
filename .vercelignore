@@ -2,6 +2,6 @@
 .qa/
 node_modules/
 dist/
-AlgoLens.html
+AlgoVisualize.html
 .env*
 *.log

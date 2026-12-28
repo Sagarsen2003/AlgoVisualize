@@ -7,9 +7,9 @@ const data = (file, mime) =>
 const index = read("dist/index.html");
 const js = index.match(/<script [^>]*src="([^"]+)"><\/script>/);
 const css = index.match(/<link rel="stylesheet" [^>]*href="([^"]+)">/);
-const logo = data("/logo.svg", "image/svg+xml");
+const logo = data("/algovisualize.svg", "image/svg+xml");
 const script = read("dist" + js[1])
-  .replaceAll("/logo.svg", logo)
+  .replaceAll("/algovisualize.svg", logo)
   .replace(/<\/script/gi, "<\\/script");
 const styles = read("dist" + css[1]).replace(
   /url\((\/assets\/[^)]+\.woff2)\)/g,
@@ -28,12 +28,12 @@ writeFileSync("dist/NOTICE.txt", licenses);
 const html = index
   .replace(js[0], "")
   .replace(css[0], () => "<style>" + styles + "</style>")
-  .replace("/logo.svg", logo)
+  .replace("/algovisualize.svg", logo)
   .replace(
     "</body>",
     () => '<script type="module">' + script + "</script>\n</body>",
   );
 writeFileSync(
-  "AlgoLens.html",
+  "AlgoVisualize.html",
   html + "\n<!--\n" + licenses.replaceAll("--", "—") + "\n-->\n",
 );

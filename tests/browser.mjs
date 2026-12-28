@@ -16,10 +16,21 @@ try {
   const field = (label) => page.getByLabel(label, { exact: true });
   await page.emulateMedia({ colorScheme: "light" });
   await page.addInitScript(() =>
-    localStorage.setItem("algolens:theme", "light"),
+    localStorage.setItem("algovisualize:theme", "light"),
   );
   await page.goto(home);
   await page.locator(".visualization").waitFor();
+  assert.equal(await page.locator(".brand").textContent(), "AlgoVisualize");
+  assert.match(await page.title(), /AlgoVisualize$/);
+  assert.equal(
+    await page.locator(".utilities a").getAttribute("href"),
+    "https://github.com/Sagarsen2003/AlgoVisualize",
+  );
+  await page.locator(".brand img").evaluate((img) => img.decode());
+  assert.equal(
+    await page.locator(".brand img").getAttribute("src"),
+    await page.locator('link[rel="icon"]').getAttribute("href"),
+  );
   const checkDark = async () => {
     const root = page.locator("html");
     assert.equal(

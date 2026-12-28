@@ -1,6 +1,6 @@
 node_modules/
 dist/
-AlgoLens.html
+AlgoVisualize.html
 .reference/
 .qa/
 *.log

@@ -67,7 +67,7 @@ const topicIcons = [
   ChartNoAxesColumn,
   Network,
 ];
-const savedKey = "algolens:saved";
+const savedKey = "algovisualize:saved";
 function readPref(key: string) {
   try {
     return localStorage.getItem(key);
@@ -84,7 +84,10 @@ function writePref(key: string, value: string) {
 }
 function readSaved(): number[] {
   try {
-    const ids = JSON.parse(readPref(savedKey) || "[]");
+    // Keep bookmarks for people who used the app before the rename.
+    const ids = JSON.parse(
+      readPref(savedKey) ?? readPref("algolens:saved") ?? "[]",
+    );
     return Array.isArray(ids) ? ids : [];
   } catch {
     return [];
@@ -948,7 +951,7 @@ function App() {
     if (!library) setLast(p.id);
     document.title =
       (library ? (route === "saved" ? "Saved" : "Problem library") : p.name) +
-      " · AlgoLens";
+      " · AlgoVisualize";
   }, [p, library, route]);
   useEffect(() => {
     const shortcut = (e: KeyboardEvent) => {
@@ -988,8 +991,10 @@ function App() {
           </Button>
         )}
         <a className="brand" href="#35">
-          <img src="/logo.svg" alt="" />
-          AlgoLens
+          <img src="/algovisualize.svg" alt="" />
+          <span>
+            Algo<span className="brand-accent">Visualize</span>
+          </span>
         </a>
         <nav>
           <a className={!library ? "active" : ""} href={"#" + last}>
@@ -1007,7 +1012,7 @@ function App() {
         </nav>
         <div className="utilities">
           <a
-            href="https://github.com/Sagarsen2003/AlgoLens"
+            href="https://github.com/Sagarsen2003/AlgoVisualize"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub repository"
