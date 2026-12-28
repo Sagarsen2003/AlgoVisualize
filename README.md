@@ -1,6 +1,15 @@
-# AlgoVisualize
+<p align="center">
+  <a href="https://algovisualize-sagar.vercel.app/">
+    <img src="./public/algovisualize.svg" width="96" height="96" alt="AlgoVisualize logo">
+  </a>
+</p>
 
-[Open AlgoVisualize](https://algovisualize-sagar.vercel.app/) · [Browse problems by topic](https://algovisualize-sagar.vercel.app/#library)
+<h1 align="center">AlgoVisualize</h1>
+
+<p align="center">
+  <a href="https://algovisualize-sagar.vercel.app/">Open AlgoVisualize</a> ·
+  <a href="https://algovisualize-sagar.vercel.app/#library">Browse problems by topic</a>
+</p>
 
 A React and TypeScript visualizer for [Sagarsen2003’s Java solutions](https://github.com/Sagarsen2003/LeetCode-Solved--Problems/tree/b53b4835653ab6e607067bdd8be20e9417bc8a10). The library contains 19 problems grouped into nine topics. Each problem has three examples, editable input, a diagram, an explanation and highlighted Java.
 
