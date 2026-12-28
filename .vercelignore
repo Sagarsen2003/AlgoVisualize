@@ -1,0 +1,7 @@
+.reference/
+.qa/
+node_modules/
+dist/
+AlgoLens.html
+.env*
+*.log
